@@ -1,0 +1,24 @@
+=== UCFS PoC (Qilin vs UCFS PointsTo) ===
+PTA args: -app=/home/doctor/Qilin/poc/ucfs_compare_wcreate2_app/build/poc2-app.jar -main=poc2.Main -pta=insens -se
+DOT: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/constraints.dot
+Node map: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/node_map.tsv
+Field map: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/field_map.tsv
+UCFS points-to: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/ucfs_points_to.tsv
+UCFS points-to graph: <disabled>
+Qilin points-to: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/qilin_points_to.tsv
+Missing (Qilin \ UCFS): /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/diff_missing.tsv
+Extra (UCFS \ Qilin): /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/diff_extra.tsv
+UCFS log: /home/doctor/Qilin/poc/qilin_ucfs_compare_wcreate2/results/ucfs_run.log
+
+Counts:
+  Qilin pairs: 51
+  UCFS pairs:  51
+  Missing:     0
+  Extra:       0
+
+Timing (sec):
+  Qilin (Main.run): 5.756
+  DOT export:       0.110
+  UCFS (Gradle):    3.565
+  Total driver:     9.669
+  UCFS/Qilin:       0.62x
